@@ -8,13 +8,19 @@ const app = new Hono();
 app.post("/api/register", registerValidator, async (c) => {
   const { username, email, password } = c.req.valid("json");
 
-  await db.insert(Users.user).values({
+  await db.insert(Users).values({
     username: username,
     email: email,
     password: password,
   });
 
-  return c.text("Hello Hono!");
+  return c.json(
+    {
+      success: true,
+      message: "Registration successful",
+    },
+    201,
+  );
 });
 
 export default app;
