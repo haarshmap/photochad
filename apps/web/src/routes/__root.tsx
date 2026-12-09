@@ -3,8 +3,12 @@ const rootLayout = () => (
   <>
     <div>
       <Link to="/">home</Link>
-      <br></br>
+      <br />
       <Link to="/register">register</Link>
+      <br />
+      <Link to="/login">login</Link>
+      <br />
+      <Link to="/logout">logout</Link>
     </div>
     <hr />
     <Outlet />
