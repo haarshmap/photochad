@@ -2,7 +2,7 @@ import { createRootRoute, Link, Outlet } from "@tanstack/react-router";
 const rootLayout = () => (
   <>
     <div>
-      <Link to="/">home</Link>
+      <Link to="/">Photochad</Link>
       <br />
       <Link to="/register">register</Link>
       <br />

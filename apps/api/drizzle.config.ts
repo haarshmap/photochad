@@ -1,4 +1,4 @@
-import "dotenv/config";
+import { env } from "cloudflare:workers";
 import { defineConfig } from "drizzle-kit";
 
 export default defineConfig({
@@ -6,6 +6,6 @@ export default defineConfig({
   schema: "./src/db/schema",
   dialect: "postgresql",
   dbCredentials: {
-    url: "postgres://postgres:idk@localhost:5432/postgres",
+    url: env.DATABASE_URL,
   },
 });
