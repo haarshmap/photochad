@@ -43,10 +43,7 @@ login.post("/api/login", registerValidator, async (c) => {
     sameSite: "Lax",
     path: "/",
   });
-  return c.json({
-    success: true,
-    message: "Login successful",
-  });
+  return c.redirect("/", 302);
 });
 
 export default login;

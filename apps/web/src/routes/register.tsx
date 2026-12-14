@@ -57,7 +57,9 @@ function Register() {
         });
 
         const data = await response.json();
-
+        if (response.ok) {
+          window.location.href = "/login";
+        }
         if (!response.ok) {
           console.error("Registration error:", data);
           return;

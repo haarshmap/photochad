@@ -9,6 +9,8 @@ const rootLayout = () => (
       <Link to="/login">login</Link>
       <br />
       <Link to="/logout">logout</Link>
+      <br />
+      <Link to="/dashboard">dashboard</Link>
     </div>
     <hr />
     <Outlet />
